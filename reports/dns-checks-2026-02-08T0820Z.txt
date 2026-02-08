@@ -1,0 +1,42 @@
+Time: 2026-02-08T08:20:33+00:00
+
+=== Resolver 1.1.1.1 ===
+NS abrak.org:
+ns1.abrak.org.
+ns2.abrak.org.
+ns3.abrak.org.
+ns4.abrak.org.
+DS abrak.org:
+A abrak.org:
+213.176.31.122
+A hub.abrak.org:
+213.176.31.122
+A n8n.abrak.org:
+213.176.31.122
+A is.abrak.org:
+213.176.31.122
+
+=== Resolver 8.8.8.8 ===
+NS abrak.org:
+DS abrak.org:
+A abrak.org:
+213.176.31.122
+A hub.abrak.org:
+213.176.31.122
+A n8n.abrak.org:
+213.176.31.122
+A is.abrak.org:
+
+=== Resolver 9.9.9.9 ===
+NS abrak.org:
+ns1.abrak.org.
+ns2.abrak.org.
+ns3.abrak.org.
+ns4.abrak.org.
+DS abrak.org:
+2371 13 2 4731C78E2504715BE34452280C0B867B5BEEA4C0E848C5D32F4294C6 3F834D57
+A abrak.org:
+A hub.abrak.org:
+A n8n.abrak.org:
+A is.abrak.org:
+213.176.31.122
